@@ -1,0 +1,45 @@
+; BonDriver_PX_S1UD_WinUSB configuration file
+; Rename this file to match the DLL filename (e.g. BonDriver_PX_S1UD_WinUSB.ini)
+
+[Settings]
+; -1 = Auto-select first available WinUSB PX-S1UD device
+;  0, 1, 2... = Select specific device index from `px_s1ud_cli.exe --list`
+DeviceIndex=-1
+
+; Optional substring filter matching USB Instance ID or Location Info
+; Example: DeviceInstanceFilter=6&28F0955B
+DeviceInstanceFilter=
+
+; Optional explicit path to isdbt_rio.inp
+; Leave empty for automatic search:
+;   1. <DLL dir>\isdbt_rio.inp
+;   2. <DLL dir>\firmware\isdbt_rio.inp
+;   3. C:\Windows\System32\drivers\isdbt_rio.inp (Sysnative-aware for 32-bit apps)
+FirmwarePath=
+
+; Maximum milliseconds to wait for demodulator lock during SetChannel
+LockTimeoutMs=2000
+
+; Number of 16KB TS ring buffer slots (64..4096; default 512 = ~8MB)
+TsQueueSlots=512
+
+; Include Space 1 (CATV C13..C63): 1=enabled, 0=UHF only
+EnableCatvSpace=1
+
+; Channel-loss Watchdog (recommended for PX-Q1UD / multi-tuner setups)
+; WatchdogEnabled=1 monitors locked channels for TS stall / demod unlock / USB errors
+WatchdogEnabled=1
+
+; AutoRecover=1 automatically re-tunes (and reopens WinUSB if needed) when channel loss occurs
+; Set AutoRecover=0 to log/detect channel loss without triggering auto re-tune
+AutoRecover=1
+
+; Milliseconds of TS stall or demod unlock before triggering channel-loss detection (1000..60000)
+StallTimeoutMs=3000
+
+; Optional log file path to record tuner open, channel loss, and recovery events per device instance
+; Relative paths resolve next to this DLL (e.g. LogFile=BonDriver_PX_S1UD.log)
+LogFile=
+
+; Emit diagnostic logs via OutputDebugStringW (viewable with DebugView): 0=off, 1=on
+DebugLog=0

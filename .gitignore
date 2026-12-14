@@ -1,0 +1,35 @@
+# Build outputs and packaged binaries
+/build/
+/dist/
+/out/
+*.obj
+*.o
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.dll
+*.exe
+
+# Local driver signing artifacts (generated per-machine by install-winusb.ps1)
+*.cat
+*.cer
+*.pfx
+*.pvk
+*.spc
+
+# Firmware binaries (must not be redistributed in source repository)
+*.inp
+
+# Recorded TS files and runtime logs
+*.ts
+*.log
+
+# IDE / OS metadata
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.user
+*.suo

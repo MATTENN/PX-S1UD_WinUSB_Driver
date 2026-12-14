@@ -1,0 +1,52 @@
+; PX-S1UD / Siano RIO WinUSB Driver Installation File
+; Compatible with Windows 10, Windows 11, Windows Server 2022 / 2025 / 2026 (x64 / x86 / ARM64)
+; Uses Microsoft-signed inbox WinUSB.sys (100% HVCI / Core Isolation & Secure Boot compatible)
+
+[Version]
+Signature   = "$Windows NT$"
+Class       = USBDevice
+ClassGuid   = {88BAE032-5A81-49f0-BC3D-A4FF138216D6}
+Provider    = %ManufacturerName%
+CatalogFile = px_s1ud_winusb.cat
+DriverVer   = 12/14/2026,1.0.0.0
+PnpLockdown = 1
+
+[Manufacturer]
+%ManufacturerName% = Standard,NTamd64,NTx86,NTarm64
+
+[Standard.NTamd64]
+%PxS1ud.DeviceDesc% = USB_Install, USB\VID_3275&PID_0080
+%Siano0600.DeviceDesc% = USB_Install, USB\VID_187F&PID_0600
+%Siano0302.DeviceDesc% = USB_Install, USB\VID_187F&PID_0302
+
+[Standard.NTx86]
+%PxS1ud.DeviceDesc% = USB_Install, USB\VID_3275&PID_0080
+%Siano0600.DeviceDesc% = USB_Install, USB\VID_187F&PID_0600
+%Siano0302.DeviceDesc% = USB_Install, USB\VID_187F&PID_0302
+
+[Standard.NTarm64]
+%PxS1ud.DeviceDesc% = USB_Install, USB\VID_3275&PID_0080
+%Siano0600.DeviceDesc% = USB_Install, USB\VID_187F&PID_0600
+%Siano0302.DeviceDesc% = USB_Install, USB\VID_187F&PID_0302
+
+[USB_Install]
+Include = winusb.inf
+Needs   = WINUSB.NT
+
+[USB_Install.Services]
+Include = winusb.inf
+Needs   = WINUSB.NT.Services
+
+[USB_Install.HW]
+AddReg = Dev_AddReg
+
+[Dev_AddReg]
+HKR,,DeviceInterfaceGUIDs,0x10000,"{9C7A3B21-6E4F-4D82-A5B1-3F8E7C1D2080}"
+HKR,,DefaultIdleState,0x00010001,0
+HKR,,DeviceIdleEnabled,0x00010001,0
+
+[Strings]
+ManufacturerName     = "PX-S1UD WinUSB Open Driver"
+PxS1ud.DeviceDesc    = "PLEX PX-S1UD ISDB-T Tuner (WinUSB)"
+Siano0600.DeviceDesc = "Siano RIO ISDB-T Tuner 0600 (WinUSB)"
+Siano0302.DeviceDesc = "Siano RIO ISDB-T Tuner 0302 (WinUSB)"
