@@ -1,6 +1,6 @@
 ﻿<#
 .SYNOPSIS
-    PX-S1UD / Siano RIO WinUSB driver installer & uninstaller for Windows 10/11/Server 2022-2026.
+    PX-S1UD / Siano RIO WinUSB driver installer & uninstaller for Windows 10/11/Server 2022/2025.
 .DESCRIPTION
     Binds Microsoft inbox WinUSB.sys to PX-S1UD (VID_3275&PID_0080) without disabling HVCI (Core Isolation)
     or enabling Windows Test Signing Mode.

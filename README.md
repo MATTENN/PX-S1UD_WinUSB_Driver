@@ -1,6 +1,6 @@
-# PX-S1UD / PX-Q1UD WinUSB Driver (Windows 10 / 11 / Server 2022–2026)
+# PX-S1UD / PX-Q1UD WinUSB Driver (Windows 10 / 11 / Server 2022 / 2025)
 
-PLEX **PX-S1UD** および **PX-Q1UD**（Siano SMS2270 / RIO チップ搭載 ISDB-T USB チューナー）を、**Windows 10 / 11 / Windows Server 2022–2026** の **コア分離（HVCI / メモリ整合性）ON・セキュアブート ON・テストモード OFF** のまま、OS にブロックされずに動作させるためのネイティブ WinUSB ユーザー空間ドライバ一式です。
+PLEX **PX-S1UD** および **PX-Q1UD**（Siano SMS2270 / RIO チップ搭載 ISDB-T USB チューナー）を、**Windows 10 / 11 / Windows Server 2022 / 2025** の **コア分離（HVCI / メモリ整合性）ON・セキュアブート ON・テストモード OFF** のまま、OS にブロックされずに動作させるためのネイティブ WinUSB ユーザー空間ドライバ一式です。
 
 ## 特長
 

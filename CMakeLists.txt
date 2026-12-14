@@ -13,7 +13,7 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
-# Statically link MSVC runtime (/MT) so output DLL/EXE work cleanly on any Windows 10/11/Server 2022-2026
+# Statically link MSVC runtime (/MT) so output DLL/EXE work cleanly on any Windows 10/11/Server 2022/2025
 set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
 
 add_compile_definitions(

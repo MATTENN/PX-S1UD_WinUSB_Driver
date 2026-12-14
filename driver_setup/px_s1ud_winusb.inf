@@ -1,5 +1,5 @@
 ; PX-S1UD / Siano RIO WinUSB Driver Installation File
-; Compatible with Windows 10, Windows 11, Windows Server 2022 / 2025 / 2026 (x64 / x86 / ARM64)
+; Compatible with Windows 10, Windows 11, Windows Server 2022 / 2025 (x64 / x86 / ARM64)
 ; Uses Microsoft-signed inbox WinUSB.sys (100% HVCI / Core Isolation & Secure Boot compatible)
 
 [Version]
